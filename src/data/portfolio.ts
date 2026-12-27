@@ -125,7 +125,7 @@ export const portfolioData: PortfolioProfile = {
     { label: 'B.Tech CGPA', value: 7.9, suffix: '/10' },
     { label: 'Intermediate', value: 94, suffix: '%' },
     { label: 'Certifications', value: 5, suffix: '+' },
-    { label: 'Live Projects', value: 3, suffix: '' },
+    { label: 'Live Projects', value: 4, suffix: '' },
   ],
   marqueeTech: [
     'Python',
@@ -233,7 +233,26 @@ export const portfolioData: PortfolioProfile = {
       image: '/images/pariselan-preview.png',
       liveUrl: 'https://pariselan.vercel.app/',
       featured: true,
-      githubUrl: 'https://github.com/',
+      githubUrl: 'https://github.com/UdayKumbhar532',
+    },
+    {
+      id: 'proj-resustudio',
+      title: 'ResuStudio — AI Resume & Cover Letter Builder',
+      category: 'AI / ML',
+      year: '2026',
+      role: 'Full-Stack & AI Developer',
+      description:
+        'A free, privacy-first AI resume and cover letter studio with 75 handcrafted templates, live A4 preview, ATS score checker, and watermark-free PDF/JPG/Word exports.',
+      highlights: [
+        '75 curated templates across fresher, modern & ATS-friendly categories',
+        'Built-in AI bullet polisher, ATS resume checker & cover letter generator',
+        'Instant watermark-free export in PDF, JPG, Word & TXT with local autosave',
+      ],
+      tech: ['React', 'TypeScript', 'Tailwind CSS', 'AI Workflows', 'Vercel'],
+      image: '/images/resustudio-preview.png',
+      liveUrl: 'https://resustudio.vercel.app/',
+      featured: true,
+      githubUrl: 'https://github.com/UdayKumbhar532',
     },
   ],
   timeline: [

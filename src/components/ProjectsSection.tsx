@@ -7,6 +7,7 @@ import { portfolioData, ProjectItem } from '../data/portfolio';
 const categories: Array<'All' | ProjectItem['category']> = [
   'All',
   'Full-Stack',
+  'AI / ML',
   'Frontend',
 ];
 
@@ -62,7 +63,7 @@ export default function ProjectsSection() {
           className={`grid gap-6 ${
             filtered.length === 1
               ? 'max-w-md mx-auto'
-              : filtered.length === 2
+              : filtered.length === 2 || filtered.length === 4
                 ? 'md:grid-cols-2 max-w-4xl mx-auto'
                 : 'md:grid-cols-2 lg:grid-cols-3'
           }`}
